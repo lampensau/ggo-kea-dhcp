@@ -15,10 +15,9 @@ github.com/CAFxX/httpcompression/contrib/klauspost/zstd
 github.com/a-h/templ
 github.com/a-h/templ/runtime
 github.com/a-h/templ/safehtml
-# github.com/andybalholm/brotli v1.2.1
+# github.com/andybalholm/brotli v1.2.7
 ## explicit; go 1.22
 github.com/andybalholm/brotli
-github.com/andybalholm/brotli/flate
 github.com/andybalholm/brotli/matchfinder
 # github.com/dustin/go-humanize v1.0.1
 ## explicit; go 1.16
